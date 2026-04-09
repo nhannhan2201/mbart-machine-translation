@@ -1,0 +1,25 @@
+# Thư mục chứa checkpoints và model weights (Dung lượng lớn, bắt buộc bỏ qua)
+outputs/
+
+# Thư mục rác/cache của Python
+__pycache__/
+*.py[cod]
+
+# Các file trọng số mô hình/data có thể sinh ra ở nơi khác
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Các file dữ liệu lớn (nếu sau này bạn có thêm vào thư mục data)
+*.csv
+*.parquet
+*.jsonl
+
+# Môi trường ảo (đề phòng)
+venv/
+env/
+.env
+
+# Thư mục cấu hình của VS Code (không cần share cho người khác)
+.vscode/
